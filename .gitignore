@@ -1,0 +1,16 @@
+# Segreti e ambienti — NON committare MAI
+*.env
+.env
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Editor / OS
+.DS_Store
+.idea/
+.vscode/
